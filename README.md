@@ -1,6 +1,6 @@
 # Spawnite templates
 
-This repository holds the files `spawnite add <item>` writes into a [Spawnite](https://wiki.spawnite.com) game, one folder per item, with `Feature` as the placeholder name. Each folder is what `add` writes at release 0.2.3 of the `@spawnite` packages, so the files match the packages you install.
+This repository holds the files `spawnite add <item>` writes into a [Spawnite](https://wiki.spawnite.com) game, one folder per item, with `Feature` as the placeholder name. Each folder is what `add` writes at release 0.2.4 of the `@spawnite` packages, so the files match the packages you install.
 
 ## Add a part to your game
 
