@@ -4,13 +4,14 @@ import {
     Slot,
     Text,
     useHealth,
-    useCharacter,
+    useWatchedCharacter,
 } from "@spawnite/engine";
 
 /** What the Feature shows a player, in one line: here,
- *  the character's health. */
+ *  the health of the character on the screen, the
+ *  player's own or the one the player watches. */
 export function Feature() {
-    const character = useCharacter() ?? null;
+    const character = useWatchedCharacter() ?? null;
     const health = useHealth(character);
     //  Nothing until the character has spawned with
     //  health to show.
